@@ -1,0 +1,57 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/admin",
+      "destination": "/desi-high-school-admin.html"
+    },
+    {
+      "source": "/gallery",
+      "destination": "/dhs-gallery.html"
+    },
+    {
+      "source": "/gallery/admin",
+      "destination": "/dhs-gallery-admin.html"
+    },
+    {
+      "source": "/admissions",
+      "destination": "/dhs-admissions.html"
+    },
+    {
+      "source": "/student-portal",
+      "destination": "/dhs-student-portal.html"
+    },
+    {
+      "source": "/teacher-portal",
+      "destination": "/dhs-teacher-portal.html"
+    },
+    {
+      "source": "/admin-portal",
+      "destination": "/dhs-admin-portal.html"
+    },
+    {
+      "source": "/apply",
+      "destination": "/dhs-application-portal.html"
+    },
+    {
+      "source": "/toppers-manager",
+      "destination": "/dhs-toppers-manager.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    }
+  ]
+}
